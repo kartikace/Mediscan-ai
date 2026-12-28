@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
+  <!-- Home — highest priority, changes weekly -->
+  <url>
+    <loc>https://mediscanai.co.in/</loc>
+    <lastmod>2026-05-22</lastmod>
+    <priority>1.0</priority>
+    <changefreq>weekly</changefreq>
+  </url>
+
+  <!-- Auth pages — high priority for new user acquisition -->
+  <url>
+    <loc>https://mediscanai.co.in/register</loc>
+    <lastmod>2026-05-22</lastmod>
+    <priority>0.9</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://mediscanai.co.in/login</loc>
+    <lastmod>2026-05-22</lastmod>
+    <priority>0.8</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+
+  <!-- Legal pages — low change frequency -->
+  <url>
+    <loc>https://mediscanai.co.in/privacy</loc>
+    <lastmod>2026-05-22</lastmod>
+    <priority>0.5</priority>
+    <changefreq>yearly</changefreq>
+  </url>
+  <url>
+    <loc>https://mediscanai.co.in/terms</loc>
+    <lastmod>2026-05-22</lastmod>
+    <priority>0.5</priority>
+    <changefreq>yearly</changefreq>
+  </url>
+
+  <!-- Security page — for trust signals -->
+  <url>
+    <loc>https://mediscanai.co.in/security-acknowledgments</loc>
+    <lastmod>2026-05-22</lastmod>
+    <priority>0.4</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+
+</urlset>

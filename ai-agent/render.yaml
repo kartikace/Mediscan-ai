@@ -1,0 +1,6 @@
+services:
+  - type: worker
+    name: mediscan-ai-agent
+    env: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: python agent.py

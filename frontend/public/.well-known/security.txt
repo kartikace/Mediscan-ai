@@ -1,0 +1,9 @@
+Contact: mailto:security@mediscanai.co.in
+Contact: mailto:support@mediscanai.co.in
+Preferred-Languages: en, hi
+Canonical: https://mediscanai.co.in/.well-known/security.txt
+Policy: https://mediscanai.co.in/privacy
+Acknowledgments: https://mediscanai.co.in/security-acknowledgments
+Expires: 2027-05-22T00:00:00.000Z
+Hiring: https://mediscanai.co.in/careers
+Encryption: https://mediscanai.co.in/.well-known/pgp-key.txt

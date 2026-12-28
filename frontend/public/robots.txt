@@ -1,0 +1,15 @@
+# MediScan AI — robots.txt
+# Only public-facing pages are indexed. All app routes are private.
+
+User-agent: *
+Disallow: /
+
+# Allow only the public landing + legal pages
+Allow: /$
+Allow: /login$
+Allow: /register$
+Allow: /privacy$
+Allow: /terms$
+Allow: /security-acknowledgments$
+
+Sitemap: https://mediscanai.co.in/sitemap.xml

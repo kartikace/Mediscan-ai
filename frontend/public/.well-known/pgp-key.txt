@@ -1,0 +1,42 @@
+# MediScan AI — Security Team PGP Public Key
+# Email:       security@mediscanai.co.in
+# Key ID:      0373D595F7F4B1C1
+# Fingerprint: 3EAC8B62730B835B2CBC144D0373D595F7F4B1C1
+# Algorithm:   RSA-4096
+# Usage:       Sign + Encrypt vulnerability reports
+#
+# To encrypt a report:
+#   gpg --import pgp-key.txt
+#   gpg --encrypt --armor -r security@mediscanai.co.in report.txt
+#
+# Verify this key at: https://mediscanai.co.in/.well-known/pgp-key.txt
+
+-----BEGIN PGP PUBLIC KEY BLOCK-----
+
+xsFNBGoP/ZoBEAClhzf/eVu02cq9Ky038gJUhD44bWEd+1UPLsbglghQ3coKX+d1
+gpcRIDbPdDvSKgKs6uGLsWvi6M/4NXS+08JEB/AqcokuJeveuADfjY3tZuigP6Um
+uG9sDlhhiy7fupTRC9jMtrRXdOcD5ELUhFPRrxVabnUUPH5y1kX/NEe/NVyw54CN
+ZBcT+jQklaL0VnhMDFggFDjcQXDygawmQZ86nKGUL2jXDpIV0zyGIS5geqUSolV+
+CSAM9FFllbZnylSHNlc9A4OJS+aD3TiPHVjvEoYlK+/VfDoYUlcRDm+rxaobYiU/
++jqY6aBhnsylWUYR43v1fM1XhEJV/dC1kHEBNyDu5Fu4MA0wYxbCOtiimEldAKgZ
+gg9HsIlYkfZBwwXLAYq/x8B/ngIcSJ57Qqmo448xWKvRCZ50LOU9VNsieW+pF3Yz
+zzNuyNkwVw0wvtap4sFg9VsbpSbzmrALiZ0tucxatOXDLefVgNwu+pEN2v9VGFiu
+ACURl3hNtNkGkJuuQVoGW2JQzjxpIxwbDREVXFYr+TgR9lTBxSEKV15wDdioHHnu
+zXhM13N48RBVCulrNZSVO7a8ekU/CtTyixT/kR8G9pqEu1qn4E5+GhLyXdBWFEYs
+gZMnEPO9B1MTb1TgCFNBUQPhIY1FTXV+K34jzFNk2YdyIxv/gYIq7zP8LQARAQAB
+zU5NZWRpU2NhbiBBSSBTZWN1cml0eSBUZWFtIChSZXNwb25zaWJsZSBEaXNjbG9z
+dXJlKSA8c2VjdXJpdHlAbWVkaXNjYW5haS5jby5pbj7CwYYEEwEKADAFAmoP/ZsC
+Gw4DCwkIAxUKCAQWAgMAAh4BFiEEPqyLYnMLg1ssvBRNA3PVlff0scEACgkQA3PV
+lff0scE+QxAAnCMS1kxZzbG8bBbxzLiozzm6v7mmzGWu+GCfiIX8OyniH5mWaJDO
+ZPstVTEaaEwmpPSCOdXP2jdXl8BizP0AHACeKQXaOvslJ99J1+E/KeQ51zOlwxX2
+X0k2h3NyB1ma6Un2Py+T2fz0IxhrR3Vkq9wPC+H82ZoxYGcGQNvCZMFnr6y1/vUP
+2Cgr7Bwbfpd160OERjcTDebzXGytSi1HCRUkeZVC2iCkT5rQ/w1bx3efQYisCph2
++N5NYNZwJXGyEv/F5ttLXw23gAkUqtborPnotT2kTq2lGEtq/06t96VLAsrVJOiA
+wqjS1ROElr3LLMoW3PGFn3I6oOvDPwYdYP6+Ni4r1jsc1xekIi3UAwIXkx4QVDz+
+0DGsO8XX6M4FBBOjQW3LN9QXTNicgDvMM77ZQgWyEGYGUz3VMv2AdaiXLZPf8GnS
+LJkN9bE5foieOYjHv84rpqABDKd9HIW6iovrbsIYuB6tvkFIB+f/OqeHqtXRrUS4
+D7Iba7D7KTe6kL+VfZrL1JQt774pr7pdj6tfSE6gPNmV8qrVTk3TChPHTITqZ3nj
++qfdRPMMm/zETfcP1TR1G1SiqYDuTCTpKFXKG6/FK/kEU1lG5SPGJon912AtW7/T
+6T8YMrXe5ScVObKovOdrwZ+mde+2rDjzBqykdkuUzDuYaRrs7r3DnJk=
+=Zqy7
+-----END PGP PUBLIC KEY BLOCK-----

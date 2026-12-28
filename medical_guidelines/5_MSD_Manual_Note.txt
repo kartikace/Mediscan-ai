@@ -1,0 +1,5 @@
+MSD Manual Info:
+The MSD Manual is an interactive website with thousands of pages. It does not exist as a single downloadable PDF.
+To give this knowledge to Dr. Aayu, you can either:
+1. Copy-paste specific chapters (like Cardiology or Pediatrics) into text files.
+2. Upload those text files using the upload_guidelines.py script.
